@@ -868,7 +868,7 @@ class TPPLLMModel(nn.Module):
             event_type_masks = F.one_hot(
                 event_types[1:], num_classes=self.num_event_types).to(self.device)  # (seq_len - 1, num_types)
 
-            type_loss = torch.sum(- event_type_masks * torch.log(next_event_type_probs[:-1])+ 1e-8)
+            type_loss = torch.sum(- event_type_masks * torch.log(next_event_type_probs[:-1]+ 1e-8))
             time_loss = torch.sum((next_event_times[:-1] - event_times[1:]) ** 2, dim=0)
 
             batch_nll_losses.append(nll_loss)
