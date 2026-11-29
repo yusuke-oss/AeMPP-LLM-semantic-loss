@@ -219,7 +219,7 @@ def perform_quantitative_analysis(
     if seq_scores and 'raw_data' in seq_scores:
         visualize_qualitative_sequence(seq_scores['raw_data'], result_save_path, phase_name, epoch, num_examples=30)
 # 🌟🌟🌟 追加: 新しく作ったCodebook単語可視化関数を呼び出す 🌟🌟🌟
-        shared_sequence_indices =visualize_codebook_selection_taxi(seq_scores['raw_data'], result_save_path, phase_name, epoch, num_examples=0, max_events=13)
+        shared_sequence_indices =visualize_codebook_selection_taxi(seq_scores['raw_data'], result_save_path, phase_name, epoch, num_examples=5, max_events=13)
         # 🌟🌟🌟 ここに追加：単語の多様性（全体集計）を実行 🌟🌟🌟
         analyze_vocabulary_diversity(seq_scores['raw_data'], result_save_path, phase_name, epoch)
         visualize_codebook_tsne_trajectory(
