@@ -40,3 +40,5 @@ checkpoints/
 
 file_sh/taxi_gemma2.sh
 file_sh/taxi_llama2.sh
+file_sh/taxi_gemma3.sh
+file_sh/taxi_gemma4.sh
